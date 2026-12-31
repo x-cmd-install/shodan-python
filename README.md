@@ -30,9 +30,9 @@ Overall score: **2.9 / 10**
 
 Lowest-scoring checks:
 
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-- **Token-Permissions** (-1/10) — No tokens found
-- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Pinned-Dependencies** (-1/10) — no dependencies found
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,616 · **Forks**: 812 · **Open issues**: 153 · **Contributors**: 28
+- **Stars**: 3,625 · **Forks**: 813 · **Open issues**: 153 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-07-03 | 0 | 0 | 1 | 0 | 7 | 0 |
-| 360d | 2026-01-04 | 0 | 0 | 3 | 0 | 8 | 0 |
-| last720d | 2025-01-09 | 0 | 0 | 9 | 0 | 14 | 0 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-07-04 | 0 | 0 | 1 | 0 | 7 | 0 |
+| 360d | 2026-01-05 | 0 | 0 | 3 | 0 | 8 | 0 |
+| last720d | 2025-01-10 | 0 | 0 | 9 | 0 | 14 | 0 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for shodan-python lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:48:21Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:48:30Z._
